@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Αρχική</title>
+    <style>
+      /* Βασικό Styling */
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f1f3f6;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      /* Top navigation styling */
+      .topnav {
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background-color: #2a3d66;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .topnav a {
+        color: #f1f3f6;
+        text-align: center;
+        padding: 20px 0;
+        text-decoration: none;
+        font-size: 16px;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .topnav a:hover {
+        background-color: #3a507d;
+        color: #fff;
+      }
+
+      .topnav a.active {
+        background-color: #1e2d4a;
+        color: #ffcc00;
+        font-weight: bold;
+      }
+
+      /* Main content styling */
+      .main-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .main-content h1 {
+        color: #2a3d66;
+        font-size: 2.8em;
+        margin-bottom: 20px;
+      }
+
+      .main-content p {
+        max-width: 700px;
+        color: #555;
+        font-size: 1.15em;
+        line-height: 1.8;
+        margin-bottom: 40px;
+      }
+
+      /* Button styling */
+      .course-button {
+        display: inline-block;
+        background-color: #ffcc00;
+        color: #2a3d66;
+        padding: 14px 28px;
+        font-size: 1em;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: background-color 0.3s, color 0.3s;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .course-button:hover {
+        background-color: #f1a900;
+        color: #fff;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <styLE>
+      .image-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 80px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .image-card {
+        background-color: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        text-align: center;
+        transition: transform 0.3s;
+      }
+
+      .image-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      }
+
+      .video-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 80px;
+        max-width: 200px;
+        margin: 0 auto;
+      }
+      
+      .video-card {
+        background-color: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        text-align: center;
+        transition: transform 0.3s;
+      }
+
+      .video-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      }
+
+      .video-container video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ensures video fills the container */
+      }
+      .back-to-top {
+          position: fixed;
+          bottom: 20px;
+          right: 20px;
+          background-color: #2a3d66;
+          color: #ffffff;
+          padding: 10px 15px;
+          text-decoration: none;
+          border-radius: 5px;
+          font-size: 14px;
+          box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.3);
+          transition: opacity 0.3s;
+          opacity: 1;
+      }
+      
+      .back-to-top:hover {
+          opacity: 1;
+      }
+    
+    </styLE>
+
+
+    <!-- Top Navigation -->
+    <div class="topnav">
+      <a class="active" href="index.html">Αρχική</a>
+      <a href="courses.html">Μαθήματα</a>
+      <a href="material.html">Υλικό</a>
+      <a href="contact.html">Ποιοι Είμαστε</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <h1>Καλωσορίσατε στον Κόσμο της Πληροφορικής!</h1>
+      <p>
+        Ανακαλύψτε τη δύναμη της γνώσης και εξελίξτε τις δεξιότητές σας μέσα από τη μεγάλη γκάμα μαθημάτων πληροφορικής που προσφέρουμε. Εδώ θα βρείτε προγράμματα σπουδών που καλύπτουν ένα ευρύ φάσμα θεμάτων, από τις βασικές αρχές του προγραμματισμού έως και τις πιο σύγχρονες τεχνολογίες και εργαλεία ανάπτυξης λογισμικού. Είτε είστε αρχάριος, είτε έχετε ήδη εμπειρία, τα μαθήματά μας είναι σχεδιασμένα ώστε να ανταποκρίνονται στις ανάγκες και τους στόχους σας.
+      </p>
+      <a class="course-button" href="courses.html">Δείτε τα Μαθήματα</a>
+    </div>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div>
+
+      <div class="image-grid">
+        <!-- Image Card -->
+        <div class="image-card">
+
+          <div class="image">
+            <img
+              src="c:\projects\sxolh\ιστος\p3200193-p3190158\misc\elearning.jpg"
+              alt="pcbuild.com"
+              width="30%"
+              height="30%"
+            />
+          </div> 
+        </div>
+      </div>
+
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+      <div class="video-grid"></div>
+        <!-- Image Card -->
+        <div class="video-card">
+        
+          <div class="video">
+            <video width="20%" height="20%" controls>
+              <source src="c:\projects\sxolh\ιστος\p3200193-p3190158\misc\Online Learning_ A World of Possibilities - LearnFree (1080p, h264, youtube).mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </div>
+    
+      <a href="#top" class="back-to-top">Πήγαινε στην κορυφή</a>
+    </div>
+    
+  </body>
+</html>

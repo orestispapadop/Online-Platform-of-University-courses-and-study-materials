@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Σχετικά με εμάς...</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f1f3f6;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      /* Top navigation styling */
+      .topnav {
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background-color: #2a3d66;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .topnav a {
+        color: #f1f3f6;
+        text-align: center;
+        padding: 20px 0;
+        text-decoration: none;
+        font-size: 16px;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .topnav a:hover {
+        background-color: #3a507d;
+        color: #fff;
+      }
+
+      .topnav a.active {
+        background-color: #1e2d4a;
+        color: #ffcc00;
+        font-weight: bold;
+      }
+
+      /* Main content styling */
+      .main-content {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .main-content h1 {
+        color: #2a3d66;
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+
+      .main-content p {
+        color: #555;
+        font-size: 1.1em;
+        margin-bottom: 40px;
+      }
+
+      /* Course cards styling */
+      .profile-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 80px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .profile-card {
+        background-color: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        text-align: left;
+        transition: transform 0.3s;
+      }
+
+      .course-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      }
+
+      .back-to-top {
+          position: fixed;
+          bottom: 20px;
+          right: 20px;
+          background-color: #2a3d66;
+          color: #ffffff;
+          padding: 10px 15px;
+          text-decoration: none;
+          border-radius: 5px;
+          font-size: 14px;
+          box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.3);
+          transition: opacity 0.3s;
+          opacity: 1;
+      }
+      
+      .back-to-top:hover {
+          opacity: 1;
+      }
+     
+    </style>
+  </head>
+
+  <body>
+    <!-- Top Navigation -->
+    <div class="topnav">
+      <a href="index.html">Αρχική</a>
+      <a class="active" href="courses.html">Μαθήματα</a>
+      <a href="material.html">Υλικό</a>
+      <a href="contact.html">Ποιοι Είμαστε</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <h1>Σχετικά με εμάς...</h1>
+      <p>Σε αυτή τη σελίδα, σας παρουσιάζουμε την ομάδα πίσω από την ανάπτυξη του ιστοτόπου, με σκοπό να γνωρίσετε τον καθένα μας ξεχωριστά. Εδώ θα βρείτε την εκπαιδευτική μας πορεία, τις γνώσεις, δεξιότητες, εμπειρίες καθώς και τη δημιουργικότητα που συνέβαλαν στη διαμόρφωση μιας λειτουργικής και ελκυστικής ιστοσελίδας που εξυπηρετεί τις ανάγκες των χρηστών.</p>
+
+      <div class="profile-grid">
+        <!-- Course Cards -->
+        <div class="profile-card">
+
+          <div class="short_par">
+            <h3>Πούλιος Στέφανος</h3>
+            <p>-Οικονομικό Πανεπιστήμιο Αθηνών(Τμήμα Πληροφορικής).</p>
+            <p>-Οικονομικό Πανεπιστήμιο Αθηνών(Τμήμα Πληροφορικής).</p> 
+          </div>
+          
+          <a class="profile-button" href="material.html">Περισσότερα</a>
+        </div>
+
+        <div class="profile-card">
+          
+          <div class="short_par">
+            <h3>Παπαδόπουλος Ορέστης</h3>
+            <p>-Οικονομικό Πανεπιστήμιο Αθηνών(Τμήμα Πληροφορικής).</p>
+            <p>-Οικονομικό Πανεπιστήμιο Αθηνών(Τμήμα Πληροφορικής).</p>
+          </div>
+          
+          <a class="profile-button" href="material.html">Περισσότερα</a>
+        </div>
+    </div>
+
+    <a href="#top" class="back-to-top">Πήγαινε στην κορυφή</a>
+  </body>
+</html>

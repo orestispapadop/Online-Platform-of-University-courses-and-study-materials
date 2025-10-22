@@ -1,0 +1,20 @@
+# IDE folders
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# Optional build artifacts
+dist/
+build/
+
+# Ignore misc folder with images
+misc/

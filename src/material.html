@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8">
+    <title>Υλικό Μαθημάτων</title>
+    <style>
+      /* Βασικό Styling */
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f6f9;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      /* Top Navigation */
+      .topnav {
+        overflow: hidden;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background-color: #2a3d66;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .topnav a {
+        color: #f1f3f6;
+        text-align: center;
+        padding: 20px 0;
+        text-decoration: none;
+        font-size: 16px;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .topnav a:hover {
+        background-color: #3a507d;
+        color: #fff;
+      }
+
+      .topnav a.active {
+        background-color: #1e2d4a;
+        color: #ffcc00;
+        font-weight: bold;
+      }
+
+      /* Main Content */
+      .main-content {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .main-content h1 {
+        color: #2a3d66;
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+
+      .main-content p {
+        color: #555;
+        font-size: 1.1em;
+        margin-bottom: 40px;
+      }
+
+      /* Section Container */
+      .section {
+        margin-bottom: 50px;
+      }
+
+      .section h2 {
+        color: #2a3d66;
+        font-size: 1.8em;
+        margin-bottom: 15px;
+      }
+
+      /* Resource Grid */
+      .resources-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        margin-bottom: 30px;
+      }
+
+      /* Book Card Styling */
+      .book-card {
+        background-color: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 220px;
+        height: 320px;
+        padding: 20px;
+        position: relative;
+        text-align: center;
+        transition: transform 0.3s;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between; /* Distributes space evenly */
+        align-items: center;
+      }
+
+      .book-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      }
+
+      .book-card img {
+        width: 100px; /* Σταθερό πλάτος */
+        height: 150px; /* Σταθερό ύψος */
+        object-fit: cover; /* Διασφαλίζει ότι οι εικόνες θα γεμίσουν το πλαίσιο χωρίς παραμόρφωση */
+        margin-bottom: 15px;
+        border-radius: 5px;
+      }
+
+      .book-card h3 {
+        font-size: 1em;
+        color: #2a3d66;
+        margin-bottom: 10px;
+        flex-grow: 1; /* Allows the title to take up available space */
+      }
+
+      .book-card a {
+      display: inline-block;
+      background-color: #ffcc00;
+      color: #2a3d66;
+      padding: 10px 15px;
+      font-size: 0.9em;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s, color 0.3s;
+      margin-top: auto; /* Ensures button stays at the bottom */
+    }
+
+      .book-card a:hover {
+        background-color: #f1a900;
+        color: #fff;
+      }
+
+      /* Lecture List Styling */
+      .lecture-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding-top: 20px;
+      }
+
+      .lecture-item {
+        background-color: #ffffff;
+        padding: 15px 25px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .lecture-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      }
+
+      .lecture-item a {
+        color: #2a3d66;
+        text-decoration: none;
+        font-size: 1.1em;
+        font-weight: bold;
+        padding: 10px 20px;
+        background-color: #ffcc00;
+        border-radius: 5px;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .lecture-item a:hover {
+        background-color: #f1a900;
+        color: #fff;
+      }
+
+      .back-to-top {
+          position: fixed;
+          bottom: 20px;
+          right: 20px;
+          background-color: #2a3d66;
+          color: #ffffff;
+          padding: 10px 15px;
+          text-decoration: none;
+          border-radius: 5px;
+          font-size: 14px;
+          box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.3);
+          transition: opacity 0.3s;
+          opacity: 1;
+      }
+      
+      .back-to-top:hover {
+          opacity: 1;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <!-- Top Navigation -->
+    <div class="topnav">
+      <a href="index.html">Αρχική</a>
+      <a href="courses.html">Μαθήματα</a>
+      <a class="active" href="material.html">Υλικό</a>
+      <a href="contact.html">Ποιοι Είμαστε</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <h1>Υλικό Μαθημάτων</h1>
+      <p>Περιηγηθείτε στα προτεινόμενα βιβλία και διαλέξεις για τα κεφάλαια των μαθημάτων.</p>
+
+      <!-- Section for Graph Theory -->
+      <div class="section">
+        <h2>Κεφάλαιο: Γράφοι</h2>
+
+        <!-- Books for Graph Theory -->
+        <div class="resources-grid">
+          <div class="book-card">
+            <img src="../misc/graph_theory.jpg" alt="Graph Theory by Wilson">
+            <h3>Graph Theory by R.J. Wilson</h3>
+            <a href="https://www.maths.ed.ac.uk/~v1ranick/papers/wilsongraph.pdf" target="_blank">Προβολή Βιβλίου</a>
+          </div>
+          <div class="book-card">
+            <img src="../misc/Reinhard.jpg" alt="Graph Theory by Diestel">
+            <h3>Graph Theory by Reinhard Diestel</h3>
+            <a href="https://www.emis.de/monographs/Diestel/en/GraphTheoryII.pdf" target="_blank">Προβολή Βιβλίου</a>
+          </div>
+          <div class="book-card">
+            <img src="../misc/Bondy_Murty.jpg" alt="Graph Theory by Bondy and Murty">
+            <h3>Graph Theory with Applications by Bondy & Murty</h3>
+            <a href="https://www.zib.de/userpage/groetschel/teaching/WS1314/BondyMurtyGTWA.pdf" target="_blank">Προβολή Βιβλίου</a>
+          </div>
+        </div>
+
+        <!-- Lectures for Graph Theory -->
+        <div class="lecture-list">
+          <div class="lecture-item">
+            <a href="https://www.youtube.com/watch?v=w6VD_ayejuU&list=PLLMmbOLFy25GUwoQ7qrtw8FPRIeW7ipVX&index=1" target="_blank">Διάλεξη 1: Introduction to Graph Theory</a>
+          </div>
+          <div class="lecture-item">
+            <a href="https://www.youtube.com/watch?v=65mbW6AXp0c&list=PLLMmbOLFy25GUwoQ7qrtw8FPRIeW7ipVX&index=18" target="_blank">Διάλεξη 2: Graph Traversal Techniques</a>
+          </div>
+          <div class="lecture-item">
+            <a href="https://www.youtube.com/watch?v=91zHpng38Y4&list=PLLMmbOLFy25GUwoQ7qrtw8FPRIeW7ipVX&index=33" target="_blank">Διάλεξη 3: Applications of Graph Theory</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section for Entity-Relationship Model -->
+      <div class="section">
+        <h2 id="specific-section">Κεφάλαιο: Μοντέλο Οντοτήτων – Συσχετίσεων</h2>
+
+        <!-- Books for Entity-Relationship Model -->
+        <div class="resources-grid">
+          <div class="book-card">
+            <img src="../misc/ppchan.jpg" alt="Entity-Relationship Model by Chen">
+            <h3>Entity-Relationship Model by P.P. Chen</h3>
+            <a href="https://dl.acm.org/doi/epdf/10.1145/320434.320440" target="_blank">Προβολή Βιβλίου</a>
+          </div>
+          <div class="book-card">
+            <img src="../misc/ACM.jpg" alt="Entity-Relationship Model with Applications">
+            <h3>Entity-Relationship Model with Applications</h3>
+            <a href="https://dl.acm.org/doi/epdf/10.1145/7474.7475" target="_blank">Προβολή Βιβλίου</a>
+          </div>
+        </div>
+
+        <!-- Lectures for Entity-Relationship Model -->
+        <div class="lecture-list">
+          <div class="lecture-item">
+            <a href="https://www.youtube.com/watch?v=xsg9BDiwiJE&t=31s" target="_blank">Διάλεξη 1: Introduction to ER Model</a>
+          </div>
+          <div class="lecture-item">
+            <a href="https://www.youtube.com/watch?v=hktyW5Lp0Vo&t=61s" target="_blank">Διάλεξη 2: Advanced ER Techniques</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#top" class="back-to-top">Πήγαινε στην κορυφή</a>
+  </body>
+</html>
